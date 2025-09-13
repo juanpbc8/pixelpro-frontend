@@ -1,0 +1,87 @@
+<!-- Barra superior -->
+<div class="bg-dark text-white py-2">
+  <div class="container d-flex justify-content-between">
+    <div>
+      <i class="bi bi-truck me-2"></i> Envío gratis en pedidos superiores a S/200
+    </div>
+    <div>
+      <a href="/pages/nosotros.html" class="text-white text-decoration-none me-3">Acerca de</a>
+      <a href="#" class="text-white text-decoration-none me-3">Contacto</a>
+      <a href="#" class="text-white text-decoration-none me-3">Asistencia</a>
+      <i class="bi bi-telephone me-2"></i> Llama +52-1-33-12345678
+    </div>
+  </div>
+</div>
+<!-- Navbar principal -->
+<nav class="container-fluid navbar navbar-expand-lg bg-white shadow-sm py-3">
+  <div class="container d-flex align-items-center">
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold fs-4 me-3" href="../index.html">
+      <img src="/assets/icons/logo-pixelpro.webp" alt="Logo PixelPro" width="50px">
+      PixelPro
+    </a>
+
+    <!-- Botón de lupa (solo visible en móvil) -->
+    <button class="btn d-lg-none me-2" type="button" data-bs-toggle="collapse" data-bs-target="#searchBar"
+      aria-controls="searchBar" aria-expanded="false" aria-label="Toggle search">
+      <i class="bi bi-search fs-5"></i>
+    </button>
+
+    <!-- Buscador -->
+    <div class="collapse d-lg-flex flex-grow-1 mx-3" id="searchBar">
+      <form class="d-flex w-100" role="search">
+        <input class="form-control me-2" type="search" placeholder="Buscar productos..." aria-label="Buscar" />
+        <button class="btn btn-outline-dark" type="submit">
+          <i class="bi bi-search"></i>
+        </button>
+      </form>
+    </div>
+
+    <!-- Íconos -->
+    <div class="d-flex align-items-center">
+      <a href="#" class="nav-link me-3">
+        <i class="bi bi-person fs-5"></i>
+      </a>
+      <a href="#" class="nav-link me-3 d-none d-md-inline">
+        <i class="bi bi-heart fs-5"></i> Favoritos
+      </a>
+      <a href="#" class="nav-link">
+        <i class="bi bi-cart fs-5"></i>
+      </a>
+    </div>
+  </div>
+</nav>
+<!-- Menú de categorías -->
+<nav class="container-fluid navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+  <div class="container">
+    <!-- Botón hamburguesa -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuCategorias"
+      aria-controls="menuCategorias" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse justify-content-center" id="menuCategorias">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="#">Productos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Monitores</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Ratones</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Audífonos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Tarjetas Gráficas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-danger fw-bold" href="#">Ofertas</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
