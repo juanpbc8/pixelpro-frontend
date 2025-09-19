@@ -236,10 +236,9 @@ nav ul li a:hover {
 /* ==============================
    RESPONSIVE DESIGN
 ============================== */
-@media (max-width: 992px) {
+/* @media (max-width: 992px) {
     nav ul {
         display: none;
-        /* Aquí podrías poner un menú hamburguesa */
     }
 
     header {
@@ -292,4 +291,4 @@ nav ul li a:hover {
         font-size: 0.9rem;
         padding: 10px 20px;
     }
-}
+} */
